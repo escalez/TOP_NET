@@ -1,12 +1,12 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
+  "versionCode": 4,
+  "versionName": "1.0.3",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
-  "apkUrl": "https://github.com/escalez/TOP_NET/releases/download/v1.0.2/topnet-v1.0.2.apk",
-  "sizeBytes": 3375806,
-  "sha256": "5fdae568ca741c969727e343229ffd55c57ba2f81924bca4c3a8e99dbd1e5c11",
-  "changelog": "- تحديث إعدادات الاتصال بالخادم الرئيسي لتحسين سرعة واستقرار الخدمة.\n- تحسينات عامة في الأداء والاستقرار.",
-  "changelogUrl": "https://raw.githubusercontent.com/escalez/TOP_NET/main/ota/changelog/v1.0.2.txt",
-  "updatedAt": "2026-12-19T00:47:19.060274600Z"
+  "apkUrl": "https://github.com/escalez/TOP_NET/releases/download/v1.0.3/topnet-v1.0.3.apk",
+  "sizeBytes": 3849935,
+  "sha256": "9fb578ccd1b02f5b8cbd0ddca9e25c6d0c8a6483321c87729871c95951540894",
+  "changelog": "- إضافة ميزة تسجيل الدخول بالبصمة في بوابتي نقاط البيع وموزّعي الكروت فقط.\n- إضافة أيقونة بصمة صغيرة بدون نص بجانب حقل كلمة المرور في شاشات دخول البوابتين.\n- إضافة خيار تفعيل/تعطيل الدخول بالبصمة بشكل مستقل من إعدادات كل بوابة.\n- حفظ رمز الجلسة مشفّراً داخل AndroidKeyStore دون حفظ كلمة المرور على الجهاز.\n- تحسينات عامة وإصلاحات في الأداء والاستقرار.",
+  "changelogUrl": "https://raw.githubusercontent.com/escalez/TOP_NET/main/ota/changelog/v1.0.3.txt",
+  "updatedAt": "2026-12-19T13:50:49.960369700Z"
 }
